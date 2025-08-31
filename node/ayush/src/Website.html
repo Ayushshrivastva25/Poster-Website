@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <style>/* styles.css */
+
+        /* General Styles */
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #121212;
+            color: #ffffff;
+            line-height: 1.6;
+        }
+        
+        .container {
+            width: 90%;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        
+        /* Header */
+        header {
+            background-color: #1f1f1f;
+            padding: 10px 0;
+        }
+        
+        header h1 {
+            color: #ffffff;
+            display: inline-block;
+        }
+        
+        nav {
+            float: right;
+        }
+        
+        nav .nav-links {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+        }
+        
+        nav .nav-links li {
+            display: inline;
+            margin-left: 20px;
+        }
+        
+        nav .nav-links a {
+            color: #ffffff;
+            text-decoration: none;
+            transition: color 0.3s ease;
+        }
+        
+        nav .nav-links a:hover {
+            color: #ff6b6b;
+        }
+        
+        .cart {
+            margin-left: 20px;
+            color: #ffffff;
+            text-decoration: none;
+            font-size: 20px;
+            transition: color 0.3s ease;
+        }
+        
+        .cart:hover {
+            color: #ff6b6b;
+        }
+        
+        /* Hero Section */
+        .hero-section {
+            text-align: center;
+            padding: 100px 20px;
+            background-color: #282828;
+        }
+        
+        .hero-section h2 {
+            font-size: 36px;
+            margin-bottom: 10px;
+        }
+        
+        .hero-section p {
+            font-size: 18px;
+            margin-bottom: 20px;
+        }
+        
+        .shop-now-btn {
+            padding: 10px 20px;
+            background-color: #ff6b6b;
+            color: #ffffff;
+            text-decoration: none;
+            border-radius: 5px;
+            transition: background-color 0.3s ease;
+        }
+        
+        .shop-now-btn:hover {
+            background-color: #e65a5a;
+        }
+        
+        /* Product Grid */
+        .product-grid {
+            padding: 50px 0;
+        }
+        
+        .product-card {
+            background-color: #1f1f1f;
+            padding: 20px;
+            margin: 15px;
+            border-radius: 8px;
+            text-align: center;
+            transition: transform 0.3s ease;
+        }
+        
+        .product-card:hover {
+            transform: translateY(-10px);
+        }
+        
+        .product-card img {
+            width: 100%;
+            height: auto;
+            border-radius: 8px;
+            margin-bottom: 10px;
+        }
+        
+        .product-card h3 {
+            font-size: 20px;
+            margin-bottom: 10px;
+        }
+        
+        .product-card p {
+            font-size: 16px;
+            color: #ff6b6b;
+            margin-bottom: 10px;
+        }
+        
+        .add-to-cart-btn {
+            padding: 8px 15px;
+            background-color: #ff6b6b;
+            color: #ffffff;
+            text-decoration: none;
+            border-radius: 5px;
+            transition: background-color 0.3s ease;
+        }
+        
+        .add-to-cart-btn:hover {
+            background-color: #e65a5a;
+        }
+        
+        /* Footer */
+        footer {
+            background-color: #1f1f1f;
+            text-align: center;
+            padding: 20px 0;
+            margin-top: 50px;
+        }
+        
+        footer p {
+            margin: 0;
+            color: #aaaaaa;
+        }
+        </style>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Poster Panda</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header Section -->
+    <header>
+        <div class="container">
+            <h1>The Adventures in colors</h1>
+            <nav>
+                <ul class="nav-links">
+                    <li><a href="#">Home</a></li>
+                    <li><a href="#">Shop</a></li>
+                    <li><a href="#">About</a></li>
+                    <li><a href="#">Contact</a></li>
+                    <a href="#" class="cart"><i class="fas fa-shopping-cart"></i></a>
+                </ul>
+                
+            </nav>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+        <div class="hero-section">
+            <h2>Welcome to Poster Panda</h2>
+            <p>Discover the best posters at unbeatable prices!</p>
+            <a href="#" class="shop-now-btn">Shop Now</a>
+        </div>
+
+        <!-- Product Grid -->
+        <section class="product-grid">
+            <div class="container">
+                <div class="product-card">
+                    <img src="https://via.placeholder.com/200" alt="Product 1">
+                    <h3>Product 1</h3>
+                    <p>Jhat bhar</p>
+                    <a href="#" class="add-to-cart-btn">Add to Cart</a>
+                </div>
+                <div class="product-card">
+                    <img src="https://via.placeholder.com/200" alt="Product 2">
+                    <h3>Product 2</h3>
+                    <p>$29.99</p>
+                    <a href="#" class="add-to-cart-btn">Add to Cart</a>
+                </div>
+                <div class="product-card">
+                    <img src="https://via.placeholder.com/200" alt="Product 3">
+                    <h3>Product 3</h3>
+                    <p>$39.99</p>
+                    <a href="#" class="add-to-cart-btn">Add to Cart</a>
+                </div>
+                <div class="product-card">
+                    <img src="https://via.placeholder.com/200" alt="Product 4">
+                    <h3>Product 4</h3>
+                    <p>$49.99</p>
+                    <a href="#" class="add-to-cart-btn">Add to Cart</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <p>&copy; Poster Panda. All rights reserved.</p>
+        </div>
+    </footer>
+</body>
+</html>
